@@ -1,0 +1,6 @@
+benchmark_id,n,W,fractional_greedy_us,greedy_01_us,dp_01_us,time_unit
+B01,10,100,2.679,1.993,15.189,microseconds
+B02,50,500,12.506,11.274,330.032,microseconds
+B03,100,1000,25.717,24.317,1298.164,microseconds
+B04,200,2000,57.831,54.811,5141.106,microseconds
+B05,500,5000,160.727,153.644,31713.631,microseconds
